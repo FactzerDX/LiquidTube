@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "LiquidTube",
+  "version": "2.0",
+  "description": "Make YouTube look like iOS Glass with Liquid hover effects.",
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "css": ["styles.css"],
+      "js": ["content.js"]
+    }
+  ]
+}
